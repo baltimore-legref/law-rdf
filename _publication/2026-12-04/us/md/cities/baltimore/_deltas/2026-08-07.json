@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "doc": "City of Balt., Md., Initiative 2026 Question I Ballot Text Certification",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ballot-initiatives/2026/question-i/ballot-text-certification",
+      "doc_mpath": "City of Balt., Md., Initiative 2026 Question I Ballot Text Certification|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ballot-initiatives|2026|question-i|",
+      "reason": null,
+      "title": "Certification of Ballot Question Text"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2026-08-07",
+  "reasons": {
+    "City of Balt., Md., Initiative 2026 Question I Ballot Text Certification": [
+      "effective"
+    ]
+  }
+}
