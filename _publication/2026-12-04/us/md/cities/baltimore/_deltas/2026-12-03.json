@@ -1,0 +1,624 @@
+{
+  "data": [
+    {
+      "doc": "City of Balt., Md., Initiative 2026 Question I",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ballot-initiatives/2026/question-i/petition",
+      "doc_mpath": "City of Balt., Md., Initiative 2026 Question I|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ballot-initiatives|2026|question-i|",
+      "reason": null,
+      "title": "Charter Amendment Petition and Text"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "I|\u00a721",
+      "ptag": "section",
+      "cite": "Article I, \u00a7 21",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/charter/I/21",
+      "doc_mpath": "City of Baltimore, Md., Charter|I|21|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 21. Baltimore Baby Fund."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "III|\u00a715",
+      "ptag": "section",
+      "cite": "Article III, \u00a7 15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/III/15",
+      "doc_mpath": "City of Baltimore, Md., Charter|III|15|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 15. General Counsel."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "IV|\u00a75",
+      "ptag": "section",
+      "cite": "Article IV, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/IV/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|IV|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5. Approval or veto of legislation."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI",
+      "ptag": "container",
+      "cite": "Article VI",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Article VI Budget and Board of Estimates"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a71",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/1",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 1. Fiscal year; Budget schedule."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a710",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/10",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|10|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 10. Establishment and organization."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a711",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/11",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|11|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 11. Powers and duties."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a712",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/12",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|12|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 12. Salary and wage scales; Work conditions."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a713",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/13",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|13|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 13. Command appearance of municipal officers."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a714",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/14",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 14. Bonds of municipal officers."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a715",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/15",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|15|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 15. Claims against or by City."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a716",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/16",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|16|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 16. Salaries of State\u2019s Attorney\u2019s Office."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a717",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/17",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|17|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 17. Expenditures for new improvements."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a718",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 18",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/18",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|18|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 18. Water, sanitary wastewater, and stormwater utilities."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a72",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/2",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 2. Preparation of proposed Ordinance of Estimates."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a73",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/3",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|3|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 3. Adoption of proposed Ordinance of Estimates."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a74",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/4",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 4. Enactment of Ordinance of Estimates."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a75",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5. Deficiencies; Supplementary appropriations."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a76",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/6",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 6. Uses of appropriations."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a77",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 7",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/7",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 7. Salaries."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a78",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/8",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 8. Procurement."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a79",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/9",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|9|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 9. Water, sanitary wastewater, and stormwater utilities."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|I",
+      "ptag": "container",
+      "cite": "Article VI, Part I",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/I",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Part I Budget"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|II",
+      "ptag": "container",
+      "cite": "Article VI, Part II",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/II",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Part II Board of Estimates"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VII|\u00a753",
+      "ptag": "section",
+      "cite": "Article VII, \u00a7 53",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VII/53",
+      "doc_mpath": "City of Baltimore, Md., Charter|VII|fire-department|53|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 53. Fire Department: Arbitration for fire fighters and officers."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VII|\u00a772",
+      "ptag": "section",
+      "cite": "Article VII, \u00a7 72",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VII/72",
+      "doc_mpath": "City of Baltimore, Md., Charter|VII|department-of-planning|72|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 72. Department of Planning: Commission \u2013 Powers and duties."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VII|\u00a78",
+      "ptag": "section",
+      "cite": "Article VII, \u00a7 8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VII/8",
+      "doc_mpath": "City of Baltimore, Md., Charter|VII|department-of-finance|8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 8. Department of Finance: Budget preparation."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VII|\u00a79",
+      "ptag": "section",
+      "cite": "Article VII, \u00a7 9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VII/9",
+      "doc_mpath": "City of Baltimore, Md., Charter|VII|department-of-finance|9|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 9. Department of Finance: Budget administration."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII",
+      "ptag": "container",
+      "cite": "Article VIII",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Article VIII Franchises"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a71",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/1",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 1. Authority to grant."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a72",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/2",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 2. Procedure; Compensation."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a73",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/3",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|3|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 3. Minor privileges."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a74",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/4",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 4. Term; Renewal; Transfer on termination."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a75",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5. Trackless trolleys."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a76",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/6",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 6. Advertising."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a77",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 7",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/7",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 7. Reservation of rights."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a78",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/8",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 8. Renewals.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a79",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/9",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|9|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 9. Minor privileges.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "X|\u00a75",
+      "ptag": "section",
+      "cite": "Article X, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/X/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|X|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5. Office of Inspector General: Budget."
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-03",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-03",
+      "doc_mpath": "City of Balt., Md., Res. 26-03|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-03. Charter Amendment \u2013 Procurement Reform"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-04. Charter Amendment \u2013 Budget, Veto, and Board of Estimates Reform"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-05",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-05",
+      "doc_mpath": "City of Balt., Md., Res. 26-05|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-05. Charter Amendment \u2013 Minor Privileges"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2026-12-03",
+  "reasons": {
+    "City of Balt., Md., Initiative 2026 Question I": [
+      "effective"
+    ],
+    "City of Balt., Md., Res. 26-03": [
+      "effective"
+    ],
+    "City of Balt., Md., Res. 26-04": [
+      "applicable",
+      "effective"
+    ],
+    "City of Balt., Md., Res. 26-05": [
+      "applicable",
+      "effective"
+    ]
+  }
+}
