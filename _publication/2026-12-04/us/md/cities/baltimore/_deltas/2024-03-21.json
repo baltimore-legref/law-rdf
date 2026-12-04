@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "doc": "City of Balt., Md., Ord. 24-313",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2024/24-313",
+      "doc_mpath": "City of Balt., Md., Ord. 24-313|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2024|",
+      "reason": null,
+      "title": "Ord. 24-313. Zoning \u2013 Discontinuance or Abandonment of Nonconforming Use \u2013 Reporting"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2024-03-21",
+  "reasons": {
+    "City of Balt., Md., Ord. 24-313": [
+      "effective"
+    ]
+  }
+}
