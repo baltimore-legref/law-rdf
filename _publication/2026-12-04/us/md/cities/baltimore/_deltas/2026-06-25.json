@@ -1,0 +1,205 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "2026",
+      "url": "/us/md/cities/baltimore/resolutions/2026",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "docs_changes": {
+        "City of Balt., Md., Res. 26-03": "Element added",
+        "City of Balt., Md., Res. 26-04": "Element added",
+        "City of Balt., Md., Res. 26-05": "Element added",
+        "City of Balt., Md., Res. 26-07": "Element added"
+      },
+      "colls_changes": {},
+      "title": "2026 Resolutions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-03",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-03",
+      "doc_mpath": "City of Balt., Md., Res. 26-03|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-03. Charter Amendment \u2013 Procurement Reform"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-03",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-03#1",
+      "doc_mpath": "City of Balt., Md., Res. 26-03|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-04. Charter Amendment \u2013 Budget, Veto, and Board of Estimates Reform"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04#1",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "\u00a72",
+      "ptag": "section",
+      "cite": "Section 2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04#2",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 2"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "\u00a73",
+      "ptag": "section",
+      "cite": "Section 3",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04#3",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|3|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 3"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-04",
+      "path": "\u00a74",
+      "ptag": "section",
+      "cite": "Section 4",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-04#4",
+      "doc_mpath": "City of Balt., Md., Res. 26-04|4|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 4"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-05",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-05",
+      "doc_mpath": "City of Balt., Md., Res. 26-05|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-05. Charter Amendment \u2013 Minor Privileges"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-05",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-05#1",
+      "doc_mpath": "City of Balt., Md., Res. 26-05|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-05",
+      "path": "\u00a72",
+      "ptag": "section",
+      "cite": "Section 2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-05#2",
+      "doc_mpath": "City of Balt., Md., Res. 26-05|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 2"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-07",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-07",
+      "doc_mpath": "City of Balt., Md., Res. 26-07|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Res. 26-07. Charter Amendment \u2013 Department of Water and Wastewater"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 26-07",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2026/26-07#1",
+      "doc_mpath": "City of Balt., Md., Res. 26-07|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2026|",
+      "reason": null,
+      "title": "Section 1"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2026-06-25",
+  "reasons": {
+    "City of Balt., Md., Res. 26-03": [
+      "created"
+    ],
+    "City of Balt., Md., Res. 26-04": [
+      "created"
+    ],
+    "City of Balt., Md., Res. 26-05": [
+      "created"
+    ],
+    "City of Balt., Md., Res. 26-07": [
+      "created"
+    ]
+  }
+}
