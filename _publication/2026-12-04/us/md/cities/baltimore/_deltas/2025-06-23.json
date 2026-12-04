@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "2025",
+      "url": "/us/md/cities/baltimore/resolutions/2025",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2025|",
+      "docs_changes": {
+        "City of Balt., Md., Res. 25-01": "Element added"
+      },
+      "colls_changes": {},
+      "title": "2025 Resolutions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "City of Balt., Md., Res. 25-01",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/resolutions/2025/25-01",
+      "doc_mpath": "City of Balt., Md., Res. 25-01|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/resolutions|2025|",
+      "reason": null,
+      "title": "Res. 25-01. Operating Budget for the Baltimore City Board of School Commissioners for the Fiscal Year Ending June 30, 2026"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2025-06-23",
+  "reasons": {
+    "City of Balt., Md., Res. 25-01": [
+      "created"
+    ]
+  }
+}
