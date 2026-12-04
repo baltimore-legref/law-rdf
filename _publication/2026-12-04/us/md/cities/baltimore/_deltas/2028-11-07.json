@@ -1,0 +1,157 @@
+{
+  "data": [
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a712",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/12",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|12|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 12. Salary and wage scales; Work conditions.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a713",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 13",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/13",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|13|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 13. Command appearance of municipal officers.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a714",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/14",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 14. Bonds of municipal officers.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a715",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/15",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|15|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 15. Claims against or by City.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a716",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/16",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|16|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 16. Salaries of State\u2019s Attorney\u2019s Office.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a717",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/17",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|II|17|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 17. Expenditures for new improvements.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VI|\u00a78",
+      "ptag": "section",
+      "cite": "Article VI, \u00a7 8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VI/8",
+      "doc_mpath": "City of Baltimore, Md., Charter|VI|I|8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 8. Procurement."
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a75",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 5. Trackless trolleys.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a76",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/6",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 6. Advertising.\n{Repealed}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "VIII|\u00a77",
+      "ptag": "section",
+      "cite": "Article VIII, \u00a7 7",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/VIII/7",
+      "doc_mpath": "City of Baltimore, Md., Charter|VIII|7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Repealed",
+      "title": "\u00a7 7. Reservation of rights.\n{Repealed}"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2028-11-07",
+  "reasons": {
+    "City of Balt., Md., Res. 26-03": [
+      "applicable"
+    ],
+    "City of Balt., Md., Res. 26-04": [
+      "applicable"
+    ],
+    "City of Balt., Md., Res. 26-05": [
+      "applicable"
+    ]
+  }
+}
