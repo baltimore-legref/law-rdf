@@ -1,0 +1,322 @@
+{
+  "data": [
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/cobra",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": "COBRA"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a740-14",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 40-14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/40-14",
+      "doc_mpath": "City of Baltimore, Md., Code|1|40|40-14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 40-14. Violations to which subtitle applies."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a741-14",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 41-14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/41-14",
+      "doc_mpath": "City of Baltimore, Md., Code|1|41|41-14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 41-14. Offenses to which subtitle applies \u2013 Listing."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-1",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-1",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-1. Definitions."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-10",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-10",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-10|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-10. Priority inspections."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-11",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-11",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-11|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-11. Posting license; license number."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-12",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-12",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-12",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-12|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-12. Transfer of license prohibited."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-15",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-15",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-15|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-15. Denial, suspension, or revocation of license \u2013 In general."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-16",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-16",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-16",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-16|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-16. Denial, suspension, or revocation of license \u2013 Notice and hearing."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-2",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-2",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-2. Rules and regulations."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-20",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-20",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-20",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-20|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-20. Sanitation Guide."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-22",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-22",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-22",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-22|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-22. Public access to information."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-25",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-25",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-25",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-25|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-25. Enforcement by citation."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-27",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-27",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-27",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-27|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-27. Data collection."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-28",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-28",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-28",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-28|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-28. Annual Report."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-4",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-4",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-4. License required."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-5",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-5",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-5. Application for new or renewal license."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-6",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-6",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-6. Prerequisites for new or renewal license \u2013 In general."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-7",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-7",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-7",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-7. Prerequisites for new or renewal license \u2013 Inspection."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-8",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-8",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Reserved",
+      "title": "\u00a7 5-8. {Reserved}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "13|\u00a75-9",
+      "ptag": "section",
+      "cite": "Article 13, \u00a7 5-9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/13/5-9",
+      "doc_mpath": "City of Baltimore, Md., Code|13|II|5|5-9|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5-9. License terms."
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 24-403",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2024/24-403",
+      "doc_mpath": "City of Balt., Md., Ord. 24-403|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2024|",
+      "reason": null,
+      "title": "Ord. 24-403. Strengthening Renters\u2019 Safety Act"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2026-01-01",
+  "reasons": {
+    "Code of Baltimore Regulations Annotated": [
+      "effective"
+    ],
+    "City of Balt., Md., Ord. 24-403": [
+      "effective"
+    ]
+  }
+}
