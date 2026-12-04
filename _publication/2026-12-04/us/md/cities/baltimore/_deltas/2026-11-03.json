@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "question-i",
+      "url": "/us/md/cities/baltimore/ballot-initiatives/2026/question-i",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ballot-initiatives|2026|question-i|",
+      "docs_changes": {
+        "City of Balt., Md., Initiative 2026 Question I": "Element added"
+      },
+      "colls_changes": {},
+      "title": "Question I \u2013 Baltimore Baby Fund",
+      "ptag": "collection"
+    },
+    {
+      "doc": "City of Balt., Md., Initiative 2026 Question I",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ballot-initiatives/2026/question-i/petition",
+      "doc_mpath": "City of Balt., Md., Initiative 2026 Question I|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ballot-initiatives|2026|question-i|",
+      "reason": null,
+      "title": "Charter Amendment Petition and Text"
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2026-11-03",
+  "reasons": {
+    "City of Balt., Md., Initiative 2026 Question I": [
+      "created"
+    ]
+  }
+}
