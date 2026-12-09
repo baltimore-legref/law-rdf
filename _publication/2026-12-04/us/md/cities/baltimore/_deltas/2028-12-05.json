@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "doc": "City of Baltimore, Md., Charter",
+      "path": "IV|\u00a75",
+      "ptag": "section",
+      "cite": "Article IV, \u00a7 5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/charter/IV/5",
+      "doc_mpath": "City of Baltimore, Md., Charter|IV|5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 5. Approval or veto of legislation."
+    }
+  ],
+  "publication_name": "publication/2026-12-04",
+  "codified_date": "2028-12-05",
+  "reasons": {
+    "City of Balt., Md., Res. 26-04": [
+      "applicable"
+    ]
+  }
+}
