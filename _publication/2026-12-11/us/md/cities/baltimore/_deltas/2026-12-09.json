@@ -1,0 +1,124 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "us/md/cities/baltimore/editorial-actions",
+      "url": "",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-12-09": "Element added"
+      },
+      "colls_changes": {},
+      "title": "us/md/cities/baltimore/editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.02",
+      "ptag": "section",
+      "cite": "14.02.01.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.02",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.02|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".02 Definitions."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.08",
+      "ptag": "section",
+      "cite": "14.02.01.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.08",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.08|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".08 Deployment."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.10",
+      "ptag": "section",
+      "cite": "14.02.01.10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.10",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.10|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".10 Compliance."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.11",
+      "ptag": "section",
+      "cite": "14.02.01.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.11",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.11|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".11 Vehicle Standards."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.15",
+      "ptag": "section",
+      "cite": "14.02.01.15",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.15",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.15|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".15 Fleet Size."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.17",
+      "ptag": "section",
+      "cite": "14.02.01.17",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.17",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.17|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".17 Seizure and Recovery."
+    },
+    {
+      "doc": "Code of Baltimore Regulations Annotated",
+      "path": "14|02|01|.23",
+      "ptag": "section",
+      "cite": "14.02.01.23",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/cobra/14.02.01.23",
+      "doc_mpath": "Code of Baltimore Regulations Annotated|14|02|01|.23|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/cobra-toc|",
+      "reason": null,
+      "title": ".23 Security Bond."
+    }
+  ],
+  "publication_name": "publication/2026-12-11",
+  "codified_date": "2026-12-09",
+  "reasons": {
+    "Editor Action 2026-12-09": [
+      "created",
+      "effective"
+    ]
+  }
+}
