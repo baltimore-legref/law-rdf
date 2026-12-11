@@ -1,0 +1,1732 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:oll="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code">
+    <dcterms:available rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-11</dcterms:available>
+    <dcterms:creator xml:lang="en">Open Law Library</dcterms:creator>
+    <dcterms:isVersionOf rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/us/md/cities/baltimore/code"/>
+    <dcterms:rights xml:lang="en">Public Domain</dcterms:rights>
+    <dcterms:tableOfContents>
+Building, Fire, and Related Codes 2024 Edition(§§ 1-101 – 612)
+General Provisions Article(§§ 1-101 – 4-404)
+Health Code(§§ 1-101 – 19-402)
+Article 1 Mayor, City Council, and Municipal Agencies(§§ 1-1 – 61-5)
+Article 2 Consumer Protections(§§ 1-3 – 17-12)
+Article 4 Community Relations(§§ 1-1 – 4-8)
+Article 5 Finance, Property, and Procurement(§§ 1-1 – 49-2)
+Article 6 Historical and Architectural Preservation(§§ 1-1 – 18A-9)
+Article 7 Natural Resources(§§ 1-1 – 62-11)
+Article 8 Ethics(§§ 1-1 – 9-22)
+Article 9 Fire Suppression and Prevention(§§ 1-1 – 10-5)
+Article 10 Harbors, Docks, and Wharves(§§ 1-1 – 10-3)
+Article 11 Labor and Employment(§§ 1-1 – 19A-12)
+Article 12 Municipal Labor Relations(§§ 1-1 – 11-13)
+Article 13 Housing and Urban Renewal(§§ 2-1 – 21-6)
+Article 14 Special Benefits Districts(§§ 1-1 – 20-17)
+Article 15 Licensing and Regulation(§§ 1-1 – 48-26)
+Article 16 Markets(§§ 1-1 – 8-10)
+Article 17 Police Department(§§ 1-1 – 3-3)
+Article 18 Educational and Cultural Programs(§§ 1-1 – 17-11)
+Article 19 Police Ordinances(§§ 1-1 – 73-4)
+Article 20 Railroads(§§ 1-1 – 11-2)
+Article 22 Retirement Systems(§§ 1 – 49)
+Article 22A Retirement Savings Plan(§§ 1-1 – 11-3)
+Article 23 Sanitation(§§ 1-1 – 21-2)
+Article 24 Water(§§ 1-1 – 21-12)
+Article 25 Sewers(§§ 1-1 – 23-4)
+Article 26 Surveys, Streets, and Highways(§§ 1-1 – 40-50)
+Article 27 Stormwater Remediation Fees(§§ 1-1 – 6-2)
+Article 28 Taxes(§§ 1-1 – 32-11)
+Article 31 Transit and Traffic(§§ 1-1 – 38-27)
+Article 32 Zoning(§§ 1-101 – 19-303)
+</dcterms:tableOfContents>
+    <dcterms:title xml:lang="en">Baltimore City Code</dcterms:title>
+    <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#Code"/>
+    <rdf:type rdf:resource="https://open.law/us/ngo/oll/_ontology/v0.1/ontology.owl#DocumentVersion"/>
+    <rdfs:label xml:lang="en">[2026-12-11/2025-07-30]: City of Baltimore, Md., Code</rdfs:label>
+    <oll:codifiedDate>2025-07-30</oll:codifiedDate>
+    <oll:dateCurrentThrough rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-06-24</oll:dateCurrentThrough>
+    <oll:docId>City of Baltimore, Md., Code</oll:docId>
+    <oll:hasChanges rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/_changes"/>
+    <oll:isPartOfPublication rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11"/>
+    <oll:lastCodifiedDocument rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/us/md/cities/baltimore/ordinances/2025/25-027"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/41-14">
+    <dcterms:title xml:lang="en">§ 41-14. Offenses to which subtitle applies – Listing.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 41-14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|41|41-14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/41-14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42">
+    <dcterms:title xml:lang="en">Subtitle 42 Department of Consumer Protection and Business Licensing</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitle 42</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-1">
+    <dcterms:title xml:lang="en">§ 42-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-10to42-15">
+    <dcterms:title xml:lang="en">§§ 42-10 to 42-15. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, §§ 42-10 to 42-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-10to42-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-10to42-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-16">
+    <dcterms:title xml:lang="en">§ 42-16. Established.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|42-16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-17">
+    <dcterms:title xml:lang="en">§ 42-17. Composition.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|42-17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-18">
+    <dcterms:title xml:lang="en">§ 42-18. Terms of office and organization.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|42-18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-19">
+    <dcterms:title xml:lang="en">§ 42-19. Powers and duties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-19</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|42-19|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-19</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-2">
+    <dcterms:title xml:lang="en">§ 42-2. Department established.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-20to42-25">
+    <dcterms:title xml:lang="en">§§ 42-20 to 42-25. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, §§ 42-20 to 42-25</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|42-20to42-25|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-20to42-25</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-26">
+    <dcterms:title xml:lang="en">§ 42-26. Commencement of action.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-26</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-26|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-26</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-27">
+    <dcterms:title xml:lang="en">§ 42-27. Copy to respondent.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-27</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-27|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-27</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-28">
+    <dcterms:title xml:lang="en">§ 42-28. Investigation procedures.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-28</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-28|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-28</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-29">
+    <dcterms:title xml:lang="en">§ 42-29. Director’s action upon completed report of findings.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-29</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-29|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-29</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-3">
+    <dcterms:title xml:lang="en">§ 42-3. Purpose.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-30">
+    <dcterms:title xml:lang="en">§ 42-30. Licensing violations – Penalties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-30</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-30|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-30</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-31to42-35">
+    <dcterms:title xml:lang="en">§§ 42-31 to 42-35. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, §§ 42-31 to 42-35</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|42-31to42-35|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-31to42-35</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-36">
+    <dcterms:title xml:lang="en">§ 42-36. Hearing procedures.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-36</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-36|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-36</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-37">
+    <dcterms:title xml:lang="en">§ 42-37. Board disposition and remedies.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-37</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-37|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-37</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-38">
+    <dcterms:title xml:lang="en">§ 42-38. Enforcement by Director.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-38</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-38|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-38</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-39">
+    <dcterms:title xml:lang="en">§ 42-39. Assistance of City Solicitor and other departments.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-39</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-39|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-39</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-4">
+    <dcterms:title xml:lang="en">§ 42-4. Powers.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-40">
+    <dcterms:title xml:lang="en">§ 42-40. Judicial review.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-40</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-40|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-40</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-41">
+    <dcterms:title xml:lang="en">§ 42-41. Confidentiality.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-41</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|42-41|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-41</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-5">
+    <dcterms:title xml:lang="en">§ 42-5. Director of the Department.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-6">
+    <dcterms:title xml:lang="en">§ 42-6. Staff and budget.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-7">
+    <dcterms:title xml:lang="en">§ 42-7. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-8">
+    <dcterms:title xml:lang="en">§ 42-8. Annual report.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-9">
+    <dcterms:title xml:lang="en">§ 42-9. Business practices under oversight of the Department – Listing.</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, § 42-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|42-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/I">
+    <dcterms:title xml:lang="en">Part I Department Established</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitle 42, Part I</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|I|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42/I</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/II">
+    <dcterms:title xml:lang="en">Part II Board of Consumer Protection and Business Licensing</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitle 42, Part II</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|II|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42/II</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/III">
+    <dcterms:title xml:lang="en">Part III Departmental ProceduresUpon Receipt or Issuance of Complaint</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitle 42, Part III</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|III|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42/III</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/IV">
+    <dcterms:title xml:lang="en">Part IV Hearing Procedures</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitle 42, Part IV</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42|IV|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42/IV</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42to48">
+    <dcterms:title xml:lang="en">Subtitles 42 to 48 [Reserved]</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitles 42 to 48</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|42to48|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element removed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/42to48</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/43to48">
+    <dcterms:title xml:lang="en">Subtitles 43 to 48 [Reserved]</dcterms:title>
+    <oll:cite xml:lang="en">Article 1, Subtitles 43 to 48</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|1|43to48|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">container</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element added</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/1/43to48</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-1">
+    <dcterms:title xml:lang="en">§ 13-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-11">
+    <dcterms:title xml:lang="en">§ 13-11. Device permit tags.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-16">
+    <dcterms:title xml:lang="en">§ 13-16. Enforcement.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-3">
+    <dcterms:title xml:lang="en">§ 13-3. License and compliance required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-5">
+    <dcterms:title xml:lang="en">§ 13-5. Investigation of applicant.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-6">
+    <dcterms:title xml:lang="en">§ 13-6. Issuance of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-7">
+    <dcterms:title xml:lang="en">§ 13-7. Denial of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-8">
+    <dcterms:title xml:lang="en">§ 13-8. Revocation or suspension of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-9">
+    <dcterms:title xml:lang="en">§ 13-9. Hearings.</dcterms:title>
+    <oll:cite xml:lang="en">Article 13, § 13-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|13|III|13|13-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/13/13-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-1">
+    <dcterms:title xml:lang="en">§ 11-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-11">
+    <dcterms:title xml:lang="en">§ 11-11. Issuance of license; fee.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-13">
+    <dcterms:title xml:lang="en">§ 11-13. Unlawful acts.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-14">
+    <dcterms:title xml:lang="en">§ 11-14. Inspection.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-15">
+    <dcterms:title xml:lang="en">§ 11-15. Revocation of license; hearing.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-17">
+    <dcterms:title xml:lang="en">§ 11-17. Penalties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-5">
+    <dcterms:title xml:lang="en">§ 11-5. License required for massage establishments.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-6">
+    <dcterms:title xml:lang="en">§ 11-6. Registration required for massagists.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-7">
+    <dcterms:title xml:lang="en">§ 11-7. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-8">
+    <dcterms:title xml:lang="en">§ 11-8. Application for license — contents; fee.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-9">
+    <dcterms:title xml:lang="en">§ 11-9. Application for license — investigation.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 11-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|11|11-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/11-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-13">
+    <dcterms:title xml:lang="en">§ 12-13. License revocation.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 12-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|12|12-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/12-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-4">
+    <dcterms:title xml:lang="en">§ 12-4. License required; fee.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 12-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|12|12-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/12-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-8">
+    <dcterms:title xml:lang="en">§ 12-8. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 12-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|12|12-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/12-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/13-1">
+    <dcterms:title xml:lang="en">§ 13-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 13-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|13|13-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/13-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/13-10">
+    <dcterms:title xml:lang="en">§ 13-10. Issuance of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 13-10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|13|13-10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/13-10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-1">
+    <dcterms:title xml:lang="en">§ 15-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-10">
+    <dcterms:title xml:lang="en">§ 15-10. Classes and scope of licenses.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-11">
+    <dcterms:title xml:lang="en">§ 15-11. Limitations and conditions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-12">
+    <dcterms:title xml:lang="en">§ 15-12. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-13">
+    <dcterms:title xml:lang="en">§ 15-13. Term, renewal, fees.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-14">
+    <dcterms:title xml:lang="en">§ 15-14. Entertainer identification.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-15">
+    <dcterms:title xml:lang="en">§ 15-15. BOPA to assist.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-18">
+    <dcterms:title xml:lang="en">§ 15-18. Revocations and suspensions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-19">
+    <dcterms:title xml:lang="en">§ 15-19. Administrative appeals.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-19</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-19|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-19</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-4">
+    <dcterms:title xml:lang="en">§ 15-4. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-5">
+    <dcterms:title xml:lang="en">§ 15-5. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-6">
+    <dcterms:title xml:lang="en">§ 15-6. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-7">
+    <dcterms:title xml:lang="en">§ 15-7. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-9">
+    <dcterms:title xml:lang="en">§ 15-9. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 15-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|15|15-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/15-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-1">
+    <dcterms:title xml:lang="en">§ 17-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|I|17-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-15">
+    <dcterms:title xml:lang="en">§ 17-15. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-16">
+    <dcterms:title xml:lang="en">§ 17-16. Classes and scope of licenses.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-17">
+    <dcterms:title xml:lang="en">§ 17-17. Limitations and conditions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-18">
+    <dcterms:title xml:lang="en">§ 17-18. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-19">
+    <dcterms:title xml:lang="en">§ 17-19. Term and renewal.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-19</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-19|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-19</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-20">
+    <dcterms:title xml:lang="en">§ 17-20. Temporary licenses.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-20</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-20|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-20</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-24">
+    <dcterms:title xml:lang="en">§ 17-24. Vendor identification – In general.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-24</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-24|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-24</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-25">
+    <dcterms:title xml:lang="en">§ 17-25. Vendor identification – Country growers.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-25</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|II|17-25|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-25</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-34">
+    <dcterms:title xml:lang="en">§ 17-34. Mobile food vendors – Operating without logbook.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-34</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|III|17-34|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-34</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-36">
+    <dcterms:title xml:lang="en">§ 17-36. All vendors – Between midnight and 6 a.m.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-36</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|III|17-36|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-36</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-4">
+    <dcterms:title xml:lang="en">§ 17-4. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|I|17-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-44">
+    <dcterms:title xml:lang="en">§ 17-44. Revocations and suspensions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-44</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|IV|17-44|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-44</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-45">
+    <dcterms:title xml:lang="en">§ 17-45. Administrative appeals. {Repealed}</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-45</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|IV|17-45|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Repealed</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-45</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-5">
+    <dcterms:title xml:lang="en">§ 17-5. Mobile vending zones.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 17-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|17|I|17-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/17-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-3">
+    <dcterms:title xml:lang="en">§ 18-3. Scope of subtitle - local produce.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 18-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|18|18-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/18-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-5">
+    <dcterms:title xml:lang="en">§ 18-5. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 18-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|18|18-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/18-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-8">
+    <dcterms:title xml:lang="en">§ 18-8. Revocation of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 18-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|18|18-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/18-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-1">
+    <dcterms:title xml:lang="en">§ 2-1. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|1|2-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-11">
+    <dcterms:title xml:lang="en">§ 2-11. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|3|2-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-15">
+    <dcterms:title xml:lang="en">§ 2-15. Fees and taxes.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|3|2-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-31">
+    <dcterms:title xml:lang="en">§ 2-31. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-31</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|5|2-31|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-31</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-37">
+    <dcterms:title xml:lang="en">§ 2-37. Fee for musical parties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-37</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|6|2-37|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-37</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-43">
+    <dcterms:title xml:lang="en">§ 2-43. Inspections.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-43</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|7|2-43|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-43</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-44">
+    <dcterms:title xml:lang="en">§ 2-44. Financial responsibility.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-44</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|7|2-44|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-44</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-45">
+    <dcterms:title xml:lang="en">§ 2-45. Nonresidents.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-45</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|7|2-45|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-45</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-52">
+    <dcterms:title xml:lang="en">§ 2-52. Inspections.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-52</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|8|2-52|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-52</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-53">
+    <dcterms:title xml:lang="en">§ 2-53. Financial responsibility.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-53</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|8|2-53|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-53</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-54">
+    <dcterms:title xml:lang="en">§ 2-54. Nonresidents.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 2-54</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|2|8|2-54|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/2-54</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-2">
+    <dcterms:title xml:lang="en">§ 20-2. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 20-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|20|20-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/20-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-5">
+    <dcterms:title xml:lang="en">§ 20-5. Bonding; contracts; delivery.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 20-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|20|20-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/20-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-6">
+    <dcterms:title xml:lang="en">§ 20-6. Reports by hotel keepers.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 20-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|20|20-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/20-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-1">
+    <dcterms:title xml:lang="en">§ 22-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-10">
+    <dcterms:title xml:lang="en">§ 22-10. Records and receipts.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-11">
+    <dcterms:title xml:lang="en">§ 22-11. Storage facilities.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-13">
+    <dcterms:title xml:lang="en">§ 22-13. Prohibited acts.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-14">
+    <dcterms:title xml:lang="en">§ 22-14. Denial, revocation, suspension, refusal to renew.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-15">
+    <dcterms:title xml:lang="en">§ 22-15. Notice and hearing.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-16">
+    <dcterms:title xml:lang="en">§ 22-16. Judicial and appellate review.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-16</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-16|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-16</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-17">
+    <dcterms:title xml:lang="en">§ 22-17. Enforcement.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-18">
+    <dcterms:title xml:lang="en">§ 22-18. Penalties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-2">
+    <dcterms:title xml:lang="en">§ 22-2. {Reserved.}</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved.</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-3">
+    <dcterms:title xml:lang="en">§ 22-3. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-4">
+    <dcterms:title xml:lang="en">§ 22-4. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-5">
+    <dcterms:title xml:lang="en">§ 22-5. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-6">
+    <dcterms:title xml:lang="en">§ 22-6. Issuance; fees.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-8">
+    <dcterms:title xml:lang="en">§ 22-8. Charges.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-9">
+    <dcterms:title xml:lang="en">§ 22-9. Surety bond; liability insurance.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 22-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|22|22-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/22-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-1">
+    <dcterms:title xml:lang="en">§ 3-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-2">
+    <dcterms:title xml:lang="en">§ 3-2. Permit required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-3">
+    <dcterms:title xml:lang="en">§ 3-3. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-4">
+    <dcterms:title xml:lang="en">§ 3-4. Posting; objections.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-5">
+    <dcterms:title xml:lang="en">§ 3-5. Hearing on objections; denial.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-6">
+    <dcterms:title xml:lang="en">§ 3-6. Term and renewal of permits.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-9">
+    <dcterms:title xml:lang="en">§ 3-9. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 3-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|3|3-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/3-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/46-11">
+    <dcterms:title xml:lang="en">§ 46-11. Refusal, revocation of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 46-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|46|46-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/46-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-1">
+    <dcterms:title xml:lang="en">§ 6-1. Issuance of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-11">
+    <dcterms:title xml:lang="en">§ 6-11. Transporters for hire.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-13">
+    <dcterms:title xml:lang="en">§ 6-13. Withdrawal of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-14">
+    <dcterms:title xml:lang="en">§ 6-14. Subtitle to be advertised.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-14</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-14|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-14</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-2">
+    <dcterms:title xml:lang="en">§ 6-2. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-5">
+    <dcterms:title xml:lang="en">§ 6-5. Fees.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-8">
+    <dcterms:title xml:lang="en">§ 6-8. License plates.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-9">
+    <dcterms:title xml:lang="en">§ 6-9. License numbers.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 6-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|6|6-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/6-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/7-2">
+    <dcterms:title xml:lang="en">§ 7-2. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 7-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|7|7-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/7-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/7-3">
+    <dcterms:title xml:lang="en">§ 7-3. Exhibition of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 7-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|7|7-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/7-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-1">
+    <dcterms:title xml:lang="en">§ 9-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|1|9-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-10">
+    <dcterms:title xml:lang="en">§ 9-10. Term and renewal of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-10</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|2|9-10|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-10</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-3">
+    <dcterms:title xml:lang="en">§ 9-3. Rules, regulations, and forms.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|1|9-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-6.1">
+    <dcterms:title xml:lang="en">§ 9-6.1. Conditional license for late-night delivery services.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-6.1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|2|9-6.1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-6.1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-7">
+    <dcterms:title xml:lang="en">§ 9-7. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|2|9-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-8">
+    <dcterms:title xml:lang="en">§ 9-8. Posting and notice; Objections.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|2|9-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-9">
+    <dcterms:title xml:lang="en">§ 9-9. Decision on review.</dcterms:title>
+    <oll:cite xml:lang="en">Article 15, § 9-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|15|9|2|9-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/15/9-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/19/71-1">
+    <dcterms:title xml:lang="en">§ 71-1. Appointment; duties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 19, § 71-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|19|71|71-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/19/71-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-1">
+    <dcterms:title xml:lang="en">§ 1-1. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-11">
+    <dcterms:title xml:lang="en">§ 1-11. License suspension or revocation.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-18">
+    <dcterms:title xml:lang="en">§ 1-18. Auction sales of jewelry — merchant’s stock.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-18</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-18|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-18</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-2">
+    <dcterms:title xml:lang="en">§ 1-2. {Reserved}</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:reason xml:lang="en">Reserved</oll:reason>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-4">
+    <dcterms:title xml:lang="en">§ 1-4. Maximum appointees; applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-6">
+    <dcterms:title xml:lang="en">§ 1-6. Designation of associates.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-8">
+    <dcterms:title xml:lang="en">§ 1-8. Surety bond.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-9">
+    <dcterms:title xml:lang="en">§ 1-9. License.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 1-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|1|1-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/1-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/10-2">
+    <dcterms:title xml:lang="en">§ 10-2. License required for retail dealers.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 10-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|10|10-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/10-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/10-8">
+    <dcterms:title xml:lang="en">§ 10-8. Penalties.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 10-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|10|10-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/10-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-12">
+    <dcterms:title xml:lang="en">§ 11-12. Inspection of records and items.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-17">
+    <dcterms:title xml:lang="en">§ 11-17. Suspension or revocation of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-17</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-17|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-17</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-2">
+    <dcterms:title xml:lang="en">§ 11-2. Licenses.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-3">
+    <dcterms:title xml:lang="en">§ 11-3. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-6">
+    <dcterms:title xml:lang="en">§ 11-6. Daily reports required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-7">
+    <dcterms:title xml:lang="en">§ 11-7. Filing with police.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 11-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|11|11-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/11-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-12">
+    <dcterms:title xml:lang="en">§ 12-12. Retention of records.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-13">
+    <dcterms:title xml:lang="en">§ 12-13. Inspection of records and items.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-13</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-13|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-13</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-15">
+    <dcterms:title xml:lang="en">§ 12-15. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-15</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-15|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-15</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-3">
+    <dcterms:title xml:lang="en">§ 12-3. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-4">
+    <dcterms:title xml:lang="en">§ 12-4. Master license for cooperatives.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-7">
+    <dcterms:title xml:lang="en">§ 12-7. Daily reports required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-8">
+    <dcterms:title xml:lang="en">§ 12-8. Filing with police.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 12-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|12|12-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/12-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/6-1">
+    <dcterms:title xml:lang="en">§ 6-1. Definitions.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 6-1</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|6|6-1|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/6-1</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/6-11">
+    <dcterms:title xml:lang="en">§ 6-11. License renewal.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 6-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|6|6-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/6-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-3">
+    <dcterms:title xml:lang="en">§ 7-3. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 7-3</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|7|7-3|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/7-3</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-4">
+    <dcterms:title xml:lang="en">§ 7-4. Permit or photo ID required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 7-4</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|7|7-4|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/7-4</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-5">
+    <dcterms:title xml:lang="en">§ 7-5. Permits — Application and issuance.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 7-5</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|7|7-5|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/7-5</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-8">
+    <dcterms:title xml:lang="en">§ 7-8. Permits — Refusal or revocation.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 7-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|7|7-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/7-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-9">
+    <dcterms:title xml:lang="en">§ 7-9. Operations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 7-9</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|7|7-9|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/7-9</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-11">
+    <dcterms:title xml:lang="en">§ 8-11. Denial, suspension, etc., of license.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-11</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-11|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-11</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-12">
+    <dcterms:title xml:lang="en">§ 8-12. Judicial and appellate review.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-12</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-12|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-12</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-2">
+    <dcterms:title xml:lang="en">§ 8-2. Rules and regulations.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-2</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-2|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-2</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-6">
+    <dcterms:title xml:lang="en">§ 8-6. License required.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-6</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-6|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-6</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-7">
+    <dcterms:title xml:lang="en">§ 8-7. Applications.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-7</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-7|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-7</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-8">
+    <dcterms:title xml:lang="en">§ 8-8. Fees.</dcterms:title>
+    <oll:cite xml:lang="en">Article 2, § 8-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|2|8|8-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/2/8-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/8/7-8">
+    <dcterms:title xml:lang="en">§ 7-8. Persons required to file – Agency officials and staff.</dcterms:title>
+    <oll:cite xml:lang="en">Article 8, § 7-8</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">City of Baltimore, Md., Code|8|7|II|7-8|</oll:documentMaterializedPath>
+    <oll:ptag xml:lang="en">section</oll:ptag>
+    <oll:status xml:lang="en">Element changed</oll:status>
+    <oll:url xml:lang="en">/us/md/cities/baltimore/code/8/7-8</oll:url>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/_changes">
+    <rdf:_100 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-45"/>
+    <rdf:_101 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-52"/>
+    <rdf:_102 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-53"/>
+    <rdf:_103 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-54"/>
+    <rdf:_104 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-2"/>
+    <rdf:_105 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-5"/>
+    <rdf:_106 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/20-6"/>
+    <rdf:_107 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-1"/>
+    <rdf:_108 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-10"/>
+    <rdf:_109 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-11"/>
+    <rdf:_10 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-20to42-25"/>
+    <rdf:_110 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-13"/>
+    <rdf:_111 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-14"/>
+    <rdf:_112 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-15"/>
+    <rdf:_113 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-16"/>
+    <rdf:_114 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-17"/>
+    <rdf:_115 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-18"/>
+    <rdf:_116 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-2"/>
+    <rdf:_117 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-3"/>
+    <rdf:_118 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-4"/>
+    <rdf:_119 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-5"/>
+    <rdf:_11 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-26"/>
+    <rdf:_120 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-6"/>
+    <rdf:_121 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-8"/>
+    <rdf:_122 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/22-9"/>
+    <rdf:_123 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-1"/>
+    <rdf:_124 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-2"/>
+    <rdf:_125 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-3"/>
+    <rdf:_126 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-4"/>
+    <rdf:_127 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-5"/>
+    <rdf:_128 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-6"/>
+    <rdf:_129 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/3-9"/>
+    <rdf:_12 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-27"/>
+    <rdf:_130 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/46-11"/>
+    <rdf:_131 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-1"/>
+    <rdf:_132 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-11"/>
+    <rdf:_133 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-13"/>
+    <rdf:_134 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-14"/>
+    <rdf:_135 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-2"/>
+    <rdf:_136 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-5"/>
+    <rdf:_137 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-8"/>
+    <rdf:_138 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/6-9"/>
+    <rdf:_139 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/7-2"/>
+    <rdf:_13 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-28"/>
+    <rdf:_140 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/7-3"/>
+    <rdf:_141 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-1"/>
+    <rdf:_142 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-10"/>
+    <rdf:_143 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-3"/>
+    <rdf:_144 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-6.1"/>
+    <rdf:_145 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-7"/>
+    <rdf:_146 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-8"/>
+    <rdf:_147 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/9-9"/>
+    <rdf:_148 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/19/71-1"/>
+    <rdf:_149 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-1"/>
+    <rdf:_14 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-29"/>
+    <rdf:_150 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-11"/>
+    <rdf:_151 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-18"/>
+    <rdf:_152 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-2"/>
+    <rdf:_153 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-4"/>
+    <rdf:_154 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-6"/>
+    <rdf:_155 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-8"/>
+    <rdf:_156 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/1-9"/>
+    <rdf:_157 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/10-2"/>
+    <rdf:_158 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/10-8"/>
+    <rdf:_159 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-12"/>
+    <rdf:_15 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-3"/>
+    <rdf:_160 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-17"/>
+    <rdf:_161 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-2"/>
+    <rdf:_162 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-3"/>
+    <rdf:_163 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-6"/>
+    <rdf:_164 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/11-7"/>
+    <rdf:_165 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-12"/>
+    <rdf:_166 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-13"/>
+    <rdf:_167 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-15"/>
+    <rdf:_168 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-3"/>
+    <rdf:_169 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-4"/>
+    <rdf:_16 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-30"/>
+    <rdf:_170 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-7"/>
+    <rdf:_171 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/12-8"/>
+    <rdf:_172 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/6-1"/>
+    <rdf:_173 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/6-11"/>
+    <rdf:_174 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-3"/>
+    <rdf:_175 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-4"/>
+    <rdf:_176 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-5"/>
+    <rdf:_177 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-8"/>
+    <rdf:_178 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/7-9"/>
+    <rdf:_179 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-11"/>
+    <rdf:_17 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-31to42-35"/>
+    <rdf:_180 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-12"/>
+    <rdf:_181 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-2"/>
+    <rdf:_182 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-6"/>
+    <rdf:_183 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-7"/>
+    <rdf:_184 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/2/8-8"/>
+    <rdf:_185 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/8/7-8"/>
+    <rdf:_18 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-36"/>
+    <rdf:_19 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-37"/>
+    <rdf:_1 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/41-14"/>
+    <rdf:_20 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-38"/>
+    <rdf:_21 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-39"/>
+    <rdf:_22 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-4"/>
+    <rdf:_23 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-40"/>
+    <rdf:_24 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-41"/>
+    <rdf:_25 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-5"/>
+    <rdf:_26 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-6"/>
+    <rdf:_27 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-7"/>
+    <rdf:_28 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-8"/>
+    <rdf:_29 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-9"/>
+    <rdf:_2 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42"/>
+    <rdf:_30 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/I"/>
+    <rdf:_31 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/II"/>
+    <rdf:_32 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/III"/>
+    <rdf:_33 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42/IV"/>
+    <rdf:_34 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42to48"/>
+    <rdf:_35 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/43to48"/>
+    <rdf:_36 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-1"/>
+    <rdf:_37 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-11"/>
+    <rdf:_38 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-16"/>
+    <rdf:_39 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-3"/>
+    <rdf:_3 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-1"/>
+    <rdf:_40 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-5"/>
+    <rdf:_41 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-6"/>
+    <rdf:_42 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-7"/>
+    <rdf:_43 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-8"/>
+    <rdf:_44 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/13/13-9"/>
+    <rdf:_45 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-1"/>
+    <rdf:_46 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-11"/>
+    <rdf:_47 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-13"/>
+    <rdf:_48 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-14"/>
+    <rdf:_49 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-15"/>
+    <rdf:_4 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-10to42-15"/>
+    <rdf:_50 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-17"/>
+    <rdf:_51 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-5"/>
+    <rdf:_52 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-6"/>
+    <rdf:_53 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-7"/>
+    <rdf:_54 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-8"/>
+    <rdf:_55 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/11-9"/>
+    <rdf:_56 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-13"/>
+    <rdf:_57 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-4"/>
+    <rdf:_58 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/12-8"/>
+    <rdf:_59 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/13-1"/>
+    <rdf:_5 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-16"/>
+    <rdf:_60 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/13-10"/>
+    <rdf:_61 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-1"/>
+    <rdf:_62 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-10"/>
+    <rdf:_63 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-11"/>
+    <rdf:_64 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-12"/>
+    <rdf:_65 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-13"/>
+    <rdf:_66 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-14"/>
+    <rdf:_67 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-15"/>
+    <rdf:_68 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-18"/>
+    <rdf:_69 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-19"/>
+    <rdf:_6 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-17"/>
+    <rdf:_70 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-4"/>
+    <rdf:_71 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-5"/>
+    <rdf:_72 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-6"/>
+    <rdf:_73 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-7"/>
+    <rdf:_74 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/15-9"/>
+    <rdf:_75 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-1"/>
+    <rdf:_76 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-15"/>
+    <rdf:_77 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-16"/>
+    <rdf:_78 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-17"/>
+    <rdf:_79 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-18"/>
+    <rdf:_7 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-18"/>
+    <rdf:_80 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-19"/>
+    <rdf:_81 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-20"/>
+    <rdf:_82 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-24"/>
+    <rdf:_83 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-25"/>
+    <rdf:_84 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-34"/>
+    <rdf:_85 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-36"/>
+    <rdf:_86 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-4"/>
+    <rdf:_87 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-44"/>
+    <rdf:_88 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-45"/>
+    <rdf:_89 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/17-5"/>
+    <rdf:_8 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-19"/>
+    <rdf:_90 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-3"/>
+    <rdf:_91 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-5"/>
+    <rdf:_92 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/18-8"/>
+    <rdf:_93 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-1"/>
+    <rdf:_94 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-11"/>
+    <rdf:_95 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-15"/>
+    <rdf:_96 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-31"/>
+    <rdf:_97 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-37"/>
+    <rdf:_98 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-43"/>
+    <rdf:_99 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/15/2-44"/>
+    <rdf:_9 rdf:resource="https://codes.baltimorecity.gov/_publication/2026-12-11/_date/2025-07-30/us/md/cities/baltimore/code/1/42-2"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag"/>
+  </rdf:Description>
+</rdf:RDF>
