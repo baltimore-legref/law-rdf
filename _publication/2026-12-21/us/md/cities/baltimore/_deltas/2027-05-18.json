@@ -1,0 +1,137 @@
+{
+  "data": [
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a740-14",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 40-14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/40-14",
+      "doc_mpath": "City of Baltimore, Md., Code|1|40|40-14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 40-14. Violations to which subtitle applies."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a741-14",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 41-14",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/41-14",
+      "doc_mpath": "City of Baltimore, Md., Code|1|41|41-14|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 41-14. Offenses to which subtitle applies \u2013 Listing."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|62",
+      "ptag": "container",
+      "cite": "Article 1, Subtitle 62",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Subtitle 62 Behavioral Health Resource Awareness Program"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a762-1",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 62-1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62-1",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|62-1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 62-1. Definitions."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a762-2",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 62-2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62-2",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|62-2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 62-2. Program established."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a762-3",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 62-3",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62-3",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|62-3|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 62-3. Posting requirements."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a762-4",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 62-4",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62-4",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|62-4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 62-4. Distribution by agencies."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a762-5",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 62-5",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/62-5",
+      "doc_mpath": "City of Baltimore, Md., Code|1|62|62-5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 62-5. Training requirements."
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-163",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-163",
+      "doc_mpath": "City of Balt., Md., Ord. 26-163|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-163. Behavioral Health Resource Awareness Act"
+    }
+  ],
+  "publication_name": "publication/2026-12-21",
+  "codified_date": "2027-05-18",
+  "reasons": {
+    "City of Balt., Md., Ord. 26-163": [
+      "effective"
+    ]
+  }
+}
