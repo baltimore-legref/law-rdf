@@ -1,0 +1,322 @@
+{
+  "data": [
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-1",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-1",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-1",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-1. Definitions."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-10",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-10",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-10",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-10|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-10. Confidentiality of application information."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-11",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-11",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-11|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-11. Access to services."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-2",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-2",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-2. Findings; Legislative intent."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-3",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-3",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-3",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-3|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-3. Program administration."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-4",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-4",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-4",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-4. Issuance of identity cards."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-5",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-5",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-5",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-5. Card content and design."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-6",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-6",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-6",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Reserved",
+      "title": "\u00a7 38-6. {Reserved}"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-7",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-7",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-7",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-7. Language assistance services."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a738-8",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 38-8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/38-8",
+      "doc_mpath": "City of Baltimore, Md., Code|1|38|38-8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 38-8. Eligibility for identity card."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|\u00a71-312",
+      "ptag": "section",
+      "cite": "Article 32, \u00a7 1-312",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/1-312",
+      "doc_mpath": "City of Baltimore, Md., Code|32|1|3|1-312|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 1-312. \u201cProperty line\u201d to \u201cRoof deck\u201d."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|10-301",
+      "ptag": "attachment",
+      "cite": "Table 10-301",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/10-301",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|10-301|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 10-301 Commercial Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|10-401",
+      "ptag": "attachment",
+      "cite": "Table 10-401",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/10-401",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|10-401|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 10-401 Commercial Districts (C-1 to C-4) \u2013 Bulk and Yard Regulations"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|11-301",
+      "ptag": "attachment",
+      "cite": "Table 11-301",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/11-301",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|11-301|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 11-301 Industrial Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|12-1302",
+      "ptag": "attachment",
+      "cite": "Table 12-1302",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/12-1302",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|12-1302|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 12-1302 Port Covington District \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|12-301",
+      "ptag": "attachment",
+      "cite": "Table 12-301",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/12-301",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|12-301|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 12-301 Office-Residential Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|12-402",
+      "ptag": "attachment",
+      "cite": "Table 12-402",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/12-402",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|12-402|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 12-402 Transit-Oriented Development Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|12-501",
+      "ptag": "attachment",
+      "cite": "Table 12-501",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/12-501",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|12-501|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 12-501 Educational Campus Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|12-601",
+      "ptag": "attachment",
+      "cite": "Table 12-601",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/12-601",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|12-601|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 12-601 Hospital Campus Districts \u2013 Permitted and Conditional Uses"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "32|attachments|16-705",
+      "ptag": "attachment",
+      "cite": "Table 16-705",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/32/zoning-tables/16-705",
+      "doc_mpath": "City of Baltimore, Md., Code|32|attachments|16-705|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Table 16-705 Required Bicycle Spaces"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-157",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-157",
+      "doc_mpath": "City of Balt., Md., Ord. 26-157|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-157. Municipal Identification Cards \u2013 Applications and Personal Information"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-161",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-161",
+      "doc_mpath": "City of Balt., Md., Ord. 26-161|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-161. Zoning \u2013 Grocery Stores"
+    }
+  ],
+  "publication_name": "publication/2026-12-21",
+  "codified_date": "2026-12-19",
+  "reasons": {
+    "City of Balt., Md., Ord. 26-157": [
+      "effective"
+    ],
+    "City of Balt., Md., Ord. 26-161": [
+      "effective"
+    ]
+  }
+}
