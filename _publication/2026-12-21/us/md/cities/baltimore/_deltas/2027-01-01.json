@@ -1,0 +1,210 @@
+{
+  "data": [
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|43",
+      "ptag": "container",
+      "cite": "Article 1, Subtitle 43",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "Subtitle 43 Department of Neighborhood Safety"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-1",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-1",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-1|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-1. Definitions."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-2",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-2",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-2|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-2. Department established."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-3",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-3",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-3",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-3|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-3. Purpose."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-4",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-4",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-4",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-4|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-4. Powers and duties."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-5",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-5",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-5",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-5|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-5. Executive Director of the Department."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-6",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-6",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-6",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-6|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-6. Staff and Budget."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-7",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-7",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-7",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-7|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-7. Rules and regulations."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|\u00a743-8",
+      "ptag": "section",
+      "cite": "Article 1, \u00a7 43-8",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43-8",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43|43-8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 43-8. Annual report."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|43to47",
+      "ptag": "container",
+      "cite": "Article 1, Subtitles 43 to 47",
+      "statuses": [
+        "Element removed"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/43to47",
+      "doc_mpath": "City of Baltimore, Md., Code|1|43to47|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Reserved",
+      "title": "Subtitles 43 to 47 [Reserved]"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "1|44to47",
+      "ptag": "container",
+      "cite": "Article 1, Subtitles 44 to 47",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/code/1/44to47",
+      "doc_mpath": "City of Baltimore, Md., Code|1|44to47|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": "Reserved",
+      "title": "Subtitles 44 to 47 [Reserved]"
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "11|\u00a73-9",
+      "ptag": "section",
+      "cite": "Article 11, \u00a7 3-9",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/11/3-9",
+      "doc_mpath": "City of Baltimore, Md., Code|11|I|3|3-9|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 3-9. Security guards."
+    },
+    {
+      "doc": "City of Baltimore, Md., Code",
+      "path": "8|\u00a77-8",
+      "ptag": "section",
+      "cite": "Article 8, \u00a7 7-8",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/cities/baltimore/code/8/7-8",
+      "doc_mpath": "City of Baltimore, Md., Code|8|7|II|7-8|",
+      "lib_mpath": "baltimore-legref/law-rdf|",
+      "reason": null,
+      "title": "\u00a7 7-8. Persons required to file \u2013 Agency officials and staff."
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-162",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element effective"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-162",
+      "doc_mpath": "City of Balt., Md., Ord. 26-162|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-162. Department of Neighborhood Safety"
+    }
+  ],
+  "publication_name": "publication/2026-12-21",
+  "codified_date": "2027-01-01",
+  "reasons": {
+    "City of Balt., Md., Ord. 26-094": [
+      "applicable"
+    ],
+    "City of Balt., Md., Ord. 26-162": [
+      "effective"
+    ]
+  }
+}
