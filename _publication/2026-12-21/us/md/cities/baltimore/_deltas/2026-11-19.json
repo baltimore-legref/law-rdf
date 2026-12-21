@@ -1,0 +1,145 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "2026",
+      "url": "/us/md/cities/baltimore/ordinances/2026",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "docs_changes": {
+        "City of Balt., Md., Ord. 26-157": "Element added",
+        "City of Balt., Md., Ord. 26-161": "Element added",
+        "City of Balt., Md., Ord. 26-163": "Element added"
+      },
+      "colls_changes": {},
+      "title": "2026 Ordinances",
+      "ptag": "collection"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-157",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-157",
+      "doc_mpath": "City of Balt., Md., Ord. 26-157|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-157. Municipal Identification Cards \u2013 Applications and Personal Information"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-157",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-157#1",
+      "doc_mpath": "City of Balt., Md., Ord. 26-157|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-161",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-161",
+      "doc_mpath": "City of Balt., Md., Ord. 26-161|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-161. Zoning \u2013 Grocery Stores"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-161",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-161#1",
+      "doc_mpath": "City of Balt., Md., Ord. 26-161|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-161",
+      "path": "\u00a72",
+      "ptag": "section",
+      "cite": "Section 2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-161#2",
+      "doc_mpath": "City of Balt., Md., Ord. 26-161|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Section 2"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-163",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-163",
+      "doc_mpath": "City of Balt., Md., Ord. 26-163|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Ord. 26-163. Behavioral Health Resource Awareness Act"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-163",
+      "path": "\u00a71",
+      "ptag": "section",
+      "cite": "Section 1",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-163#1",
+      "doc_mpath": "City of Balt., Md., Ord. 26-163|1|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Section 1"
+    },
+    {
+      "doc": "City of Balt., Md., Ord. 26-163",
+      "path": "\u00a72",
+      "ptag": "section",
+      "cite": "Section 2",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/cities/baltimore/ordinances/2026/26-163#2",
+      "doc_mpath": "City of Balt., Md., Ord. 26-163|2|",
+      "lib_mpath": "baltimore-legref/law-rdf|us/md/cities/baltimore/ordinances|2026|",
+      "reason": null,
+      "title": "Section 2"
+    }
+  ],
+  "publication_name": "publication/2026-12-21",
+  "codified_date": "2026-11-19",
+  "reasons": {
+    "City of Balt., Md., Ord. 26-157": [
+      "created"
+    ],
+    "City of Balt., Md., Ord. 26-161": [
+      "created"
+    ],
+    "City of Balt., Md., Ord. 26-163": [
+      "created"
+    ]
+  }
+}
